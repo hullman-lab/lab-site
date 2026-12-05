@@ -21,16 +21,16 @@
   pdf: "https://arxiv.org/abs/2609.38005"
   thumb: "assets/images/paper-thumb-probabilistic-reasoning.png"
 
+- title: "Calibrating LLM Explanations to Human Decisions with Reinforcement Learning"
+  authors: "Dong Shu, Ziyang Guo, Negar Kamali, Matthew Groh, Jessica Hullman"
+  venue: "arXiv preprint"
+  link: "https://arxiv.org/abs/2610.17306"
+  pdf: "https://arxiv.org/pdf/2610.17306"
+  thumb: "assets/images/paper-thumb-hd-rl.png"
+
 - title: "This Human Study Did Not Involve Human Subjects: Validating LLM Simulations as Behavioral Evidence"
   authors: "Jessica Hullman, David Broska, Huaman Sun, Aaron Shaw"
   venue: "arXiv preprint"
   link: "https://arxiv.org/abs/2602.15785"
   pdf: "https://arxiv.org/abs/2602.15785"
   thumb: "assets/images/paper-thumb-llm-simulations.png"
-
-- title: "What's a Multiverse Good for Anyway?"
-  authors: "Julia M. Rohrer, Jessica Hullman, Andrew Gelman"
-  venue: "PsyArXiv preprint"
-  link: "https://osf.io/preprints/psyarxiv/37g29_v2"
-  pdf: "https://osf.io/preprints/psyarxiv/37g29_v2"
-  thumb: "assets/images/paper-thumb-multiverse.png"
